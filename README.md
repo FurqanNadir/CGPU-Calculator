@@ -33,4 +33,4 @@ The grade values are carried forward from the original project data. University 
 
 ---
 
-Built by [Bucksmon](https://github.com/Bucksmon).
+Built by [Furqan Nadir](https://github.com/FurqanNadir).
